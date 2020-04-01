@@ -3,7 +3,7 @@
 ## Agenda
 
 1. Announcements
-    - Transelerate Update (Jim)
+    - TransCelerate Update (Jim)
     - Roche/Novartis webinar recap - [openPharma](https://openpharma.github.io/visR/) (Jim)
     - PhUSE collaboration update (Melvin/Jeremy/Bill)
 2. nep-explorer updates
