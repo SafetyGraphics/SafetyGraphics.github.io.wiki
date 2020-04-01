@@ -2,16 +2,16 @@
 
 ## Agenda
 
-1. Announcements Discussion
-  - Transelerate Update (Jim)
-  - Roche/Novartis webinar recap (Jim)
-  - PhUSE collaboration update (Melvin/Jeremy/Bill)
+1. Announcements
+    - Transelerate Update (Jim)
+    - Roche/Novartis webinar recap (Jim)
+    - PhUSE collaboration update (Melvin/Jeremy/Bill)
 2. nep-explorer updates
-  - Tech meeting oveview - [minutes](https://github.com/SafetyGraphics/nep-explorer/wiki/Meeting-Minutes)
-  - Interactive graphic update [demo](https://safetygraphics.github.io/nep-explorer/test-page/) (Jeremy/Spencer)
-  - data structure discussion - [issue](https://github.com/SafetyGraphics/safetyCharts/issues/6)
+    - Tech meeting oveview - [minutes](https://github.com/SafetyGraphics/nep-explorer/wiki/Meeting-Minutes)
+    - Interactive graphic update [demo](https://safetygraphics.github.io/nep-explorer/test-page/) (Jeremy/Spencer)
+    - data structure discussion - [issue](https://github.com/SafetyGraphics/safetyCharts/issues/6)
 3. COVID discussion
-  - Implications for safety monitoring 
-  - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
+    - Implications for safety monitoring 
+    - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
 
 ## Action Items/Decisions
