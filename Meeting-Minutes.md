@@ -4,7 +4,9 @@
 
 1. Announcements
     - TransCelerate Update (Jim)
+      - Moving away from being a maintenance organization 😢 
     - Roche/Novartis webinar recap - [openPharma](https://openpharma.github.io/visR/) (Jim)
+      - Focus on workflow for R tools in Pharma. Looking at efficacy domain. 
     - PhUSE collaboration update (Melvin/Jeremy/Bill)
 2. nep-explorer updates
     - Tech meeting oveview - [minutes](https://github.com/SafetyGraphics/nep-explorer/wiki/Meeting-Minutes)
