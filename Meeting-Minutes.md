@@ -4,7 +4,7 @@
 
 1. Announcements
     - Transelerate Update (Jim)
-    - Roche/Novartis webinar recap (Jim)
+    - Roche/Novartis webinar recap - [openPharma](https://openpharma.github.io/visR/) (Jim)
     - PhUSE collaboration update (Melvin/Jeremy/Bill)
 2. nep-explorer updates
     - Tech meeting oveview - [minutes](https://github.com/SafetyGraphics/nep-explorer/wiki/Meeting-Minutes)
