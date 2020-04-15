@@ -1,4 +1,16 @@
-# 2020-04-01 - Full Team meeting
+# 2020-04-15 - Full Team Meetings
+
+## Agenda/Minutes
+
+1. Announcements
+  - Abstracts accepted to useR and DIA 
+  - Demos planned for Merck/Beigene/FDA and CIOMS DILI group
+  - [Planning development](https://github.com/SafetyGraphics/safetyGraphics/wiki/v2.0-Planning) for safetyGraphics v2.0!
+2. COVID discussion 
+    - Implications for safety monitoring (Jim/Xiao)
+    - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
+
+# 2020-04-01 - Full Team Meeting
 
 ## Agenda/Minutes
 
@@ -19,4 +31,3 @@
     - Implications for safety monitoring 
     - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
 
-## Action Items/Decisions
