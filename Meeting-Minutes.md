@@ -3,15 +3,15 @@
 ## Agenda/Minutes
 
 1. Announcements
-  - Abstracts updates:
-    - useR
-    - DIA session with Greg Ball
-    - JSM hepatic explorer presentation
-    - SCT webinar with Bob Temple
-    - AASLD Proposal (Mengchun)
-    - IEEE Vis (Idea from Zak)
-  - Demos planned for Merck/Beigene/FDA and CIOMS DILI group
-  - [Planning development](https://github.com/SafetyGraphics/safetyGraphics/wiki/v2.0-Planning) for safetyGraphics v2.0!
+    - Abstracts updates:
+        - useR
+        - DIA session with Greg Ball
+        - JSM hepatic explorer presentation
+        - SCT webinar with Bob Temple
+        - AASLD Proposal (Mengchun)
+        - IEEE Vis (Idea from Zak)
+    - Demos planned for Merck/Beigene/FDA and CIOMS DILI group
+    - [Planning development](https://github.com/SafetyGraphics/safetyGraphics/wiki/v2.0-Planning) for safetyGraphics v2.0!
 2. Validation and Submission of Interactive Graphics (Zak)
 3. COVID discussion 
     - Implications for safety monitoring (Jim/Xiao)
