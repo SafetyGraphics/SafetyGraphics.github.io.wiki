@@ -13,7 +13,7 @@
     - Demos planned for Merck/Beigene/FDA and CIOMS DILI group
     - [Planning development](https://github.com/SafetyGraphics/safetyGraphics/wiki/v2.0-Planning) for safetyGraphics v2.0!
 2. Validation and Submission of Interactive Graphics (Zak)
-3. COVID discussion 
+3. COVID discussion - Next time
     - Implications for safety monitoring (Jim/Xiao)
     - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
 
