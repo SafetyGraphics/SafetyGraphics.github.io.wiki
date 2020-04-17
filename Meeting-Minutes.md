@@ -1,4 +1,17 @@
-# 2020-04-15 - Full Team Meetings
+# 2020-04-29 - Full Team Meeting
+
+## Agenda/Minutes
+
+1. Announcements
+2. Recap Beigene/FDA presentation (Bill)
+3. Validation/Qualification Planning (Jeremy/Jim)
+  - Brief overview of existing QC process (Jeremy)
+  - Discuss recruiting Validation specialist to lead effort? 
+4. COVID discussion?
+    - Implications for safety monitoring (Jim/Xiao)
+    - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
+
+# 2020-04-15 - Full Team Meeting
 
 ## Agenda/Minutes
 
@@ -13,9 +26,6 @@
     - Demos planned for Merck/Beigene/FDA and CIOMS DILI group
     - [Planning development](https://github.com/SafetyGraphics/safetyGraphics/wiki/v2.0-Planning) for safetyGraphics v2.0!
 2. Validation and Submission of Interactive Graphics (Zak)
-3. COVID discussion - Next time
-    - Implications for safety monitoring (Jim/Xiao)
-    - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
 
 # 2020-04-01 - Full Team Meeting
 
