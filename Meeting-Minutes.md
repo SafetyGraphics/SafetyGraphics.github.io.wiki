@@ -3,6 +3,7 @@
 ## Agenda/Minutes
 
 1. Announcements
+   - Slack Pilot (Xiao)
 2. Recap Beigene/FDA presentation (Bill)
 3. Validation/Qualification Planning (Jeremy/Jim)
    - Brief overview of existing QC process (Jeremy)
