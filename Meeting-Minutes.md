@@ -5,8 +5,8 @@
 1. Announcements
 2. Recap Beigene/FDA presentation (Bill)
 3. Validation/Qualification Planning (Jeremy/Jim)
-  - Brief overview of existing QC process (Jeremy)
-  - Discuss recruiting Validation specialist to lead effort? 
+   - Brief overview of existing QC process (Jeremy)
+   - Discuss recruiting Validation specialist to lead effort? 
 4. COVID discussion?
     - Implications for safety monitoring (Jim/Xiao)
     - Graphic Displays - [list of links](https://github.com/RhoInc/covid-heatmap/wiki/COVID-Links) & [new graphic prototype](https://rhoinc.github.io/covid-heatmap/)
