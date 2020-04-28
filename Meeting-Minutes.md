@@ -5,6 +5,7 @@
 1. Announcements
    - Slack Pilot (Xiao)
 2. Recap Beigene/FDA presentation (Bill)
+   - Follow-up discussion with Beigene (Jeremy)
 3. Validation/Qualification Planning (Jeremy/Jim)
    - Brief overview of existing QC process (Jeremy)
    - Discuss recruiting Validation specialist to lead effort? 
