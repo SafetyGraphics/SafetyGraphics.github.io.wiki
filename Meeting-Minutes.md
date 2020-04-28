@@ -4,7 +4,8 @@
 
 1. Announcements
    - Slack Pilot (Xiao)
-   - Tech Workstream - new invite
+   - Gilead Discussions (Jeremy)
+   - Tech Workstream - new invite (Jeremy)
 2. Recap Beigene/FDA presentation (Bill)
    - Follow-up discussion with Beigene (Jeremy)
 3. Validation/Qualification Planning (Jeremy/Jim)
