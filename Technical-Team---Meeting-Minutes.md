@@ -1,7 +1,10 @@
 # 2020-05-19
 
 ## Agenda
+
 - Next steps for hep-explorer. Create issues. 
+- Volcano plot next steps
+- Slack guidelines
 - Discuss Issac's safetycharts PR
 - Discuss Jeremy's work on safetygraphics 2.0
 
