@@ -1,12 +1,21 @@
+# 2020-06-03
+
+- safetyGraphics 2.0
+- code review - walkthrough
+
 # 2020-05-19
 
-## Agenda
+## Agenda / Notes
 
-- Next steps for hep-explorer. Create issues. 
-- Volcano plot next steps
-- Slack guidelines
+- Next steps for hep-explorer. Create issues. (Jim)
+  - Action Item: File issue for adding nR ratio to the hep-explorer tool (Jeremy)
+- Volcano plot next steps (Xiao)
+   - AI: Set up kickoff meeting for phase 2 (Xiao)
+- Slack guidelines (Xiao)
+   - AI: Jeremy to invite Lijuan (JW)
 - Discuss Issac's safetycharts PR
-- Discuss Jeremy's work on safetygraphics 2.0
+    - AI: Set up code review chat (JW)
+- Discuss Jeremy's work on safetygraphics 2.0 - Next time
 
 # 2020-04-22
 
