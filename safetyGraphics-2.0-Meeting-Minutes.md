@@ -21,4 +21,10 @@ Jeremy, Xiao, Maya, Renan
 8. Next Steps - Team to continue review of charting module and associated vignette and consider whether a formal class (R6? Tidymodules?) is worth implementing. 
 
 
+## Action items for next time:
+- Get safetyGraphics app working! 
+- Review how safetyCharts fits into safetyGraphics (`makeChartConfig.R`)
+- Follow the vignette (and edit as needed) to add your own custom chart to the app (requires R file and YAML)
 
+# A first draft of the safetyGraphics functions. I plan to add high level descriptions of what everything does too :)
+![function graph](https://i.ibb.co/9prJJz7/Screen-Shot-2020-11-24-at-1-21-00-PM.png)
